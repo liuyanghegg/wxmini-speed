@@ -1,0 +1,8 @@
+debug/
+release/
+__pycache__/
+*.pyc
+*.spec
+speed_engine.exe
+speed_launcher.exe
+speed_launcher.exe
